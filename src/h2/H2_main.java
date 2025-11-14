@@ -1,6 +1,6 @@
 package h2;
 
-public class H3_main {
+public class H2_main {
 
 	public static void main(String[] args) {
 		
@@ -52,19 +52,11 @@ public class H3_main {
 			
 		}
 		
-		if (x == true && y == true) {
+		if (x == true && y == true || x == false && y == true) {
 			
 			c = false;
 			
-		} else if (x == true && y == false) {
-			
-			c = true;
-			
-		} else if (x == false && y == true) {
-			
-			c = false;
-			
-		} else if (x == false &&  y == false) {
+		} else if (x == true && y == false || x == false &&  y == false) {
 			
 			c = true;
 			

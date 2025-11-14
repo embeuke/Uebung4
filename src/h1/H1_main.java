@@ -8,11 +8,6 @@ public class H1_main {
 		double price = 3.4;
 		
 		switch(zone) {
-		
-		case 0:
-			
-			price = 0.00;
-			break;
 			
 		case 1: 
 			
@@ -38,15 +33,10 @@ public class H1_main {
 			price = 3.55;
 			break;
 		
-		case 6:
-			
-			price = 4.00;
-			break;
-		
 		default:
 			
 			price = 4.00;
-			break;
+			
 		
 		}
 		
